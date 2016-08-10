@@ -1,3 +1,3 @@
 Welcome to the tdm wiki!
 
-Brainstorm
+[Brainstorm](https://github.com/nricheton/tdm/wiki/Brainstorm)
