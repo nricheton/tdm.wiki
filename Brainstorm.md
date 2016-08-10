@@ -54,12 +54,12 @@ Tests case data:
 ```java
 public void testBasic(){
 
-TestData dataId = tdm.create( “user”,
- 		map( “group”, “ADMIN”, 
-“loginFailed”,3)
+TestData dataId = tdm.create( "user",
+ 		map( "group", "ADMIN", 
+"loginFailed",3)
 );
 
-User u = UserService.getUser( dataI.id( “user”));
+User u = UserService.getUser( dataI.id( "user"));
 AssertTrue( u.isAdmin);
 assertFalse(u.canLogin());
 }
@@ -67,16 +67,23 @@ assertFalse(u.canLogin());
 public void testWithOrders(){
 
 TestData dataId = tdm.create(
- “userWithOrders”, map( “orderCount”,10),
- “userWithOrder”, map(“orderCount”,0)
+ "userWithOrders", map( "orderCount",10),
+ "userWithOrder", map("orderCount",0)
 );
 
-assertTrue ( OrderService.getCommands(dataId.id( “user0”)) > 0 );
-assertTrue( OrderService.getCommands( dataId.id( “user1)) == 0 );
+assertTrue ( OrderService.getCommands(dataId.id( "user0")) > 0 );
+assertTrue( OrderService.getCommands( dataId.id( "user1")) == 0 );
 }
 ```
 
 map() uses Guava-style map creation.
+
+## Selenium-testing
+
+
+`
+http://tdm/create?data=user&group=ADMIN&loginFailed=3
+`
 
 ## Wiring 
 
