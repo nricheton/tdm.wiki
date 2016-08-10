@@ -30,6 +30,22 @@ Folder/Folder/templates/<name>/
 Folder/Folder/objects/<name>/
 ```
 
+## Business case examples
+
+Tests case data:
+
+|Data:|user|
+|----|----|
+| group| ADMIN |
+| loginFailed | 3|
+
+|Data (user0):|userWithOrders|
+|----|----|
+| orderCount | 10 |
+
+|Data (user1):|userWithOrders|
+|----|----|
+| orderCount | 0 |
 
 ## Unit tests examples
 
