@@ -87,4 +87,16 @@ http://tdm/create?data=user&group=ADMIN&loginFailed=3
 
 ## Wiring 
 
+### Java unit test
+
+Within unit tests, we try not to depend on external components.
+Wiring is done using ioc (spring,...) or test setups 
+
+When integration tests are required, tdm client/server is used.
+
+### Javascript unit test
+
+
+### integration / perf
+
 TODO. 
