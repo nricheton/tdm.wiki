@@ -68,11 +68,47 @@ public void testWithOrders(){
 
 TestData dataId = tdm.create(
  "userWithOrders", map( "orderCount",10),
- "userWithOrder", map("orderCount",0)
+ "userWithOrders", map("orderCount",0)
 );
 
 assertTrue ( OrderService.getCommands(dataId.id( "user0")) > 0 );
 assertTrue( OrderService.getCommands( dataId.id( "user1")) == 0 );
+}
+
+
+/**
+* Run multiple variants
+**/
+public void testWithOrdersVariants(){
+
+   for( TestDataVariant variant : tdm.variants("userWithOrders") ){
+   // Run this test with all variants of userWithOrders
+   // Do not combine multiple variants automatically : this would create too many tests
+
+      TestData dataId = variant.create(
+         "userWithOrders", map( "orderCount",10),
+         "userWithOrders", map("orderCount",0)
+      );
+
+      assertTrue ( OrderService.getCommands(dataId.id( "user0")) > 0 );
+      assertTrue( OrderService.getCommands( dataId.id( "user1")) == 0 );
+   }
+}
+
+/**
+* Run multiple variants with annotations
+**/
+@Variants( "userWithOrders" )
+public void testWithOrdersVariants(){
+
+      TestData dataId = variant.create(
+         "userWithOrders", map( "orderCount",10),
+         "userWithOrders", map("orderCount",0)
+      );
+
+      assertTrue ( OrderService.getCommands(dataId.id( "user0")) > 0 );
+      assertTrue( OrderService.getCommands( dataId.id( "user1")) == 0 );
+   
 }
 ```
 
