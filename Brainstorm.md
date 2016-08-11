@@ -30,6 +30,13 @@ Folder/Folder/templates/<name>/
 Folder/Folder/objects/<name>/
 ```
 
+### Data format
+  * Object / template data : 
+     * json / yaml  ?
+  * Scripting : Scripting is required for templating complex types or injection a parametrized number of objects.
+     * js (required for client-side implementations) 
+
+
 ## Business case examples
 
 Tests case data:
