@@ -13,14 +13,14 @@
 ## Concepts :
  *	Object Templates : business object definition, which can be parametrized
  *	Business object type : model and its injector
- *	NO TEST CASE(templates with values ) to prevent reuse a a single test case regardless of the needs of each single test.
+ *	No unique/full test dataset. Instead use templates and values to prevent reuse a a single test case regardless of the needs of each single test.
  *	TestID : data identifier within the test. Can be used to retrieve the technical ID.
    *	Defaults to object type
    *	Can be set by the test
    *	On conflict  type0, type1
 
 
-##Data layout :
+## Data layout :
 * File & path based
 * Tests lookup for a complete path + object type + name
 * UI performs a scan of directories
